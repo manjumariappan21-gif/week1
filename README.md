@@ -97,3 +97,48 @@ Entities Identified:
  Outcome:
 
 Week 2 was successfully completed by analyzing the entities, attributes, keys, relationships, and cardinality of the E-Commerce Order Management Database System. This analysis provides the foundation for creating the ER Diagram, Normalization, and SQL database implementation in the upcoming weeks.
+
+WEEK 3:
+
+Entity Relationship (ER) Diagram and Relational Schema Design:
+
+Project Title:
+
+E-Commerce Order Management Database System:
+
+Student Name:
+
+Manju.M
+
+Course:
+
+Bachelor of Computer Applications (BCA)
+
+Week 3
+
+Objective:
+
+The objective of Week 3 is to design the Entity Relationship (ER) Diagram and convert the conceptual database model into a Relational Schema for the E-Commerce Order Management Database System.
+
+Work Completed:
+
+Designed the complete Entity Relationship (ER) Diagram.
+Represented all entities with their attributes.
+Identified Primary Keys (PK) and Foreign Keys (FK).
+Defined relationships between entities.
+Specified relationship cardinality.
+Identified participation constraints.
+Converted the ER Diagram into a Relational Schema.
+Verified the mapping between entities and relational tables.
+Prepared the ER Diagram Design Report.
+
+Files Included:
+
+ER_Diagram.png
+Relational_Schema.pdf
+ER_Design_Report.pdf
+README.md
+
+Outcome:
+
+Week 3 was successfully completed by designing the Entity Relationship (ER) Diagram and converting it into a Relational Schema. The ER model clearly represents the entities, attributes, primary keys, foreign keys, relationships, and cardinality of the E-Commerce Order Management Database System. This logical database design will be used for normalization and SQL database implementation in the upcoming weeks.
